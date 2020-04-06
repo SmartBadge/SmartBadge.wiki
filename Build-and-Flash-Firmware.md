@@ -1,5 +1,5 @@
 These instructions are for building an flashing the firmware needed for the SmartBadge to the ESP32.
-You may need to install the [communications tools](https://github.com/Andrew-Ritchie/Smart-Badge/wiki/communication-with-ESP32) before proceeding
+You may need to install the [communications tools](communication-with-ESP32) before proceeding
 
 ## Installing Dependencies
 
