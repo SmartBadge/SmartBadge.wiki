@@ -35,10 +35,10 @@ File structure
  > ##### `BlueCommSlave()`
  > Constructs a slave Bluetooth node.
 
- > ##### `BlueCommMaster.irq(fn)`
+ > ##### `BlueCommSlave.irq(fn)`
  > Registers the function `fn` as the interrupt callback for when the device receives data.
 
- > ##### `BlueCommMaster.send(data)`
+ > ##### `BlueCommSlave.send(data)`
  > Sends `data` to the connected master.
 </details>
 
